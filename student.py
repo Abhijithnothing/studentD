@@ -1,0 +1,14 @@
+name="Abhijith"
+age=21
+usn=41
+marks=85
+clg="BVB"
+sem=3
+div="A"
+print("Name:",name) 
+print("Age:",age)   
+print("USN:",usn)
+print("Marks:",marks)
+print("College:",clg)
+print("Semester:",sem)
+print("Division:",div)
